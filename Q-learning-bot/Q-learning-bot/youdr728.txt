@@ -1,0 +1,9 @@
+Koden för Q-learning ligger i klassen algorithm.py
+States rewards ligger i StatesAndRewards.py
+Resterande kod för att initiera q-learning ligger i basic_agent, on_step
+jag har också lagt till lite ändringar i tasks.attack, men de är bortkommenterade
+json fil för att spara q-värden data, q-table.json
+main.py startar spelet
+Antalet avsnitt per träningcykel bestäms av main.py
+Spelomgångs loopen (ett enskilt avsnitt) bryts i run_sc2.py
+test_save_data.py är endast för att testa att data kan sparas rätt till q-table.json

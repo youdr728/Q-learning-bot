@@ -1,0 +1,5 @@
+End of Episode: 1 || My combat units: 15 || Result: Victory
+End of Episode: 2 || My combat units: 13 || Result: Victory
+End of Episode: 3 || My combat units: 14 || Result: Victory
+End of Episode: 4 || My combat units: 14 || Result: Victory
+End of Episode: 5 || My combat units: 15 || Result: Victory
